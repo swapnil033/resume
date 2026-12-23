@@ -2,12 +2,12 @@
   "basics": {
     "name": "Swapnil Deverukhkar",
     "role": "Android, Flutter and Spring Developer",
-    "objective": "Engineer with 6+ years of experience building reliable, user-focused products.",
+    "objective": "Engineer with 6+ years of experience building reliable, user-focused products. Based in Mumbai, India.",
     "email": "swapnildev33@gmail.com",
-    "mobile": "+91 9987124185",
+    "mobile": "",
     "location": "Mumbai, India",
-    "dob": "30 March 1998",
-    "linkedin": "https://www.linkedin.com/in/swapnil-devrukhkar-268b63158",
+    "dob": "",
+    "linkedin": "https://linkedin.com/in/swapnil-devrukhkar-268b63158",
     "github": "https://github.com/swapnil033"
   },
   "experience": [
@@ -17,11 +17,11 @@
       "period": "Feb 2026 – Present",
       "location": "Mumbai, India",
       "highlights": [
-        "Working as a senior android developer for maintaining multiple apps",
-        "Working as a Spring Boot developer for developing backend with claude code",
-        "Working close with clients",
-        "publishing/updating apps on google play store",
-        "developing/maintaining cross platform apps using Flutter"
+        "Maintain multiple apps as a senior Android developer",
+        "Develop Spring Boot backends using Claude Code",
+        "Work closely with clients",
+        "Publish and update apps on the Google Play Store",
+        "Develop and maintain cross-platform apps with Flutter"
       ]
     },
     {
@@ -30,9 +30,9 @@
       "period": "Oct 2024 – Feb 2026",
       "location": "Mumbai, India",
       "highlights": [
-        "Working as a senior android developer for maintaining multiple apps",
-        "Adding new features in existing apps",
-        "publishing/updating apps on google play store"
+        "Maintained multiple apps as a senior Android developer",
+        "Added new features to existing apps",
+        "Published and updated apps on the Google Play Store"
       ]
     },
     {
@@ -41,10 +41,9 @@
       "period": "Mar 2023 – Oct 2024",
       "location": "Mumbai, India",
       "highlights": [
-        "Working as a senior android developer for maintaining multiple apps",
-        "Adding new features in existing apps",
-        "I am responsible for android department for building many forms and screens using android jetpack compose technology, api integration, working with 3rd party apis .",
-        "In this period, I have learned dagger, dagger hilt and building ui in jetpack compose. "
+        "Maintained multiple apps and added new features",
+        "Responsible for the Android department: built many forms and screens with Jetpack Compose, integrated APIs and worked with third-party APIs",
+        "Learned Dagger, Dagger Hilt and UI development in Jetpack Compose"
       ]
     },
     {
@@ -53,7 +52,7 @@
       "period": "Apr 2022 – Mar 2023",
       "location": "Mumbai, India",
       "highlights": [
-        "Working as a senior android developer, worked on many android projects."
+        "Worked on many Android projects"
       ]
     },
     {
@@ -62,8 +61,8 @@
       "period": "Mar 2019 – Mar 2023",
       "location": "Mumbai, India",
       "highlights": [
-        "Worked as an android and flutter developer, worked on many projects.",
-        "Self learned flutter meanwhile"
+        "Worked on many Android and Flutter projects",
+        "Self-taught Flutter during this time"
       ]
     },
     {
@@ -72,25 +71,67 @@
       "period": "Aug 2019 – Oct 2020",
       "location": "Mumbai, India",
       "highlights": [
-        "Gained a lot of android basic knowledge during work.",
-        "Responsible for making UI and integrating APIs for android apps."
+        "Gained strong Android fundamentals",
+        "Built UIs and integrated APIs for Android apps"
       ]
     }
   ],
   "skills": [
-    { "category": "Languages", "items": ["Kotlin", "Java", "JavaScript", "Python", "SQL"] },
-    { "category": "Frameworks", "items": ["Spring Boot", "React", "Node.js", "Jetpack Compose"] },
-    { "category": "Tools", "items": ["Git", "GitHub", "Postman", "Figma"] },
-    { "category": "Practices", "items": ["Clean Architecture", "Test-driven development", "Code review", "Agile"] }
+    {
+      "category": "Languages",
+      "items": [
+        "Kotlin",
+        "Java",
+        "JavaScript",
+        "Python",
+        "SQL"
+      ]
+    },
+    {
+      "category": "Frameworks",
+      "items": [
+        "Spring Boot",
+        "React",
+        "Node.js",
+        "Jetpack Compose"
+      ]
+    },
+    {
+      "category": "Tools",
+      "items": [
+        "Git",
+        "GitHub",
+        "Postman",
+        "Figma"
+      ]
+    },
+    {
+      "category": "Practices",
+      "items": [
+        "Clean Architecture",
+        "Test-driven development",
+        "Code review",
+        "Agile"
+      ]
+    }
   ],
   "languages": [
-    { "name": "English", "level": "Fluent" },
-    { "name": "Hindi", "level": "Native" },
-    { "name": "Marathi", "level": "Conversational" }
+    {
+      "name": "English",
+      "level": "Fluent"
+    },
+    {
+      "name": "Hindi",
+      "level": "Native"
+    },
+    {
+      "name": "Marathi",
+      "level": "Conversational"
+    }
   ],
   "education": [
     {
-      "degree": "Bsc.I.T",
+      "degree": "B.Sc. IT",
       "institution": "University of Mumbai",
       "period": "2016 – 2018",
       "location": "Mumbai, India",

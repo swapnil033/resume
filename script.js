@@ -101,12 +101,13 @@ function render(data) {
   $("name").textContent = b.name || "";
   $("role").textContent = b.role || "";
   $("objective").textContent = b.objective || "";
-  $("objective").hidden = !b.objective;
+  $("profile-section").hidden = !b.objective;
   document.title = [b.name, b.role].filter(Boolean).join(" – ") || "Resume";
   document.querySelector('meta[name="description"]').content =
     b.objective || `Resume of ${b.name || ""}`;
 
   renderContact(b);
+  $("contact-section").hidden = !$("contact").children.length;
 
   renderTimeline("experience", "experience-section", data.experience, (j) => ({
     title: j.role,
