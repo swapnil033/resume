@@ -1,0 +1,100 @@
+{
+  "basics": {
+    "name": "Swapnil Deverukhkar",
+    "role": "Android, Flutter and Spring Developer",
+    "objective": "Engineer with 6+ years of experience building reliable, user-focused products.",
+    "email": "swapnildev33@gmail.com",
+    "mobile": "+91 9987124185",
+    "location": "Mumbai, India",
+    "dob": "30 March 1998",
+    "linkedin": "https://www.linkedin.com/in/swapnil-devrukhkar-268b63158",
+    "github": "https://github.com/swapnil033"
+  },
+  "experience": [
+    {
+      "role": "Senior Android Developer",
+      "company": "ASAG (Remote)",
+      "period": "Feb 2026 – Present",
+      "location": "Mumbai, India",
+      "highlights": [
+        "Working as a senior android developer for maintaining multiple apps",
+        "Working as a Spring Boot developer for developing backend with claude code",
+        "Working close with clients",
+        "publishing/updating apps on google play store",
+        "developing/maintaining cross platform apps using Flutter"
+      ]
+    },
+    {
+      "role": "Senior Android Developer",
+      "company": "Freelancing With Zaidi Corporation (Remote)",
+      "period": "Oct 2024 – Feb 2026",
+      "location": "Mumbai, India",
+      "highlights": [
+        "Working as a senior android developer for maintaining multiple apps",
+        "Adding new features in existing apps",
+        "publishing/updating apps on google play store",
+      ]
+    },
+    {
+      "role": "Senior Android Developer",
+      "company": "Freelancing With ASAG (Remote)",
+      "period": "Mar 2023 – Oct 2024",
+      "location": "Mumbai, India",
+      "highlights": [
+        "Working as a senior android developer for maintaining multiple apps",
+        "Adding new features in existing apps",
+        "I am responsible for android department for building many forms and screens using android jetpack compose technology, api integration, working with 3rd party apis .",
+        "In this period, I have learned dagger, dagger hilt and building ui in jetpack compose. ",
+      ]
+    },
+    {
+      "role": "Senior Android Developer",
+      "company": "SOV Technologies (Remote)",
+      "period": "Apr 2022 – Mar 2023",
+      "location": "Mumbai, India",
+      "highlights": [
+        "Working as a senior android developer, worked on many android projects."
+      ]
+    },
+    {
+      "role": "Android & Flutter Developer",
+      "company": "Soft tech",
+      "period": "Mar 2019 – Mar 2023",
+      "location": "Mumbai, India",
+      "highlights": [
+        "Worked as an android and flutter developer, worked on many projects.",
+        "Self learned flutter meanwhile"
+      ]
+    },
+    {
+      "role": "Junior Android Developer",
+      "company": "Zaidi Corporation",
+      "period": "Aug 2019 – Oct 2020",
+      "location": "Mumbai, India",
+      "highlights": [
+        "Gained a lot of android basic knowledge during work.",
+        "Responsible for making UI and integrating APIs for android apps."
+      ]
+    }
+  ],
+  "skills": [
+    { "category": "Languages", "items": ["Kotlin", "Java", "JavaScript", "Python", "SQL"] },
+    { "category": "Frameworks", "items": ["Spring Boot", "React", "Node.js", "Jetpack Compose"] },
+    { "category": "Tools", "items": ["Git", "GitHub", "Postman", "Figma"] },
+    { "category": "Practices", "items": ["Clean Architecture", "Test-driven development", "Code review", "Agile"] }
+  ],
+  "languages": [
+    { "name": "English", "level": "Fluent" },
+    { "name": "Hindi", "level": "Native" },
+    { "name": "Marathi", "level": "Conversational" }
+  ],
+  "education": [
+    {
+      "degree": "Bsc.I.T",
+      "institution": "University of Mumbai",
+      "period": "2016 – 2018",
+      "location": "Mumbai, India",
+      "details": ""
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume</title>
+  <meta name="description" content="Online resume">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page" id="resume" hidden>
+    <aside class="side">
+      <h1 id="name"></h1>
+      <p class="role" id="role"></p>
+      <p class="objective" id="objective"></p>
+      <dl class="contact" id="contact"></dl>
+      <button class="print-btn" id="print" type="button">Save as PDF</button>
+    </aside>
+
+    <main class="main">
+      <section id="experience-section" aria-labelledby="experience-title">
+        <h2 id="experience-title">Work experience</h2>
+        <ol class="timeline" id="experience"></ol>
+      </section>
+
+      <section id="skills-section" aria-labelledby="skills-title">
+        <h2 id="skills-title">Skills</h2>
+        <dl class="skills" id="skills"></dl>
+      </section>
+
+      <section id="education-section" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <ol class="timeline" id="education"></ol>
+      </section>
+
+      <section id="languages-section" aria-labelledby="languages-title">
+        <h2 id="languages-title">Languages</h2>
+        <ul class="languages" id="languages"></ul>
+      </section>
+    </main>
+  </div>
+
+  <p class="status" id="status" role="status">Loading resume…</p>
+  <noscript><p class="status">This page needs JavaScript to display the resume.</p></noscript>
+
+  <script src="script.js"></script>
+</body>
+</html>
