@@ -138,8 +138,7 @@ async function init() {
     $("resume").hidden = false;
     status.hidden = true;
   } catch (err) {
-    status.textContent =
-      "Could not load the resume data. If you opened this file directly, run a local server instead (see README).";
+    status.textContent = "Could not load the resume data: " + err.message;
     console.error(err);
   }
 }
